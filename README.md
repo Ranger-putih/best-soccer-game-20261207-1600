@@ -1,8 +1,8 @@
 # Tarkam: RT 03 vs RT 01 — Sepak Bola Kampung
 
 [![make.fun · best-soccer-game-20261207-1600](https://make.fun/badge/best-soccer-game-20261207-1600.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
-![rank](https://make.fun/badge/Ranger-putih/best-soccer-game-20261207-1600/rank.svg)
-![reward](https://make.fun/badge/Ranger-putih/best-soccer-game-20261207-1600/reward.svg)
+[![rank](https://make.fun/badge/best-soccer-game-20261207-1600/Ranger-putih/best-soccer-game-20261207-1600/rank.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
+[![reward](https://make.fun/badge/best-soccer-game-20261207-1600/Ranger-putih/best-soccer-game-20261207-1600/reward.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
 
 Game sepak bola 2D original: RT 03, tim underdog kampung, menantang juara bertahan RT 01 di lapangan kampung bawah lampu sorot, disaksikan penonton di pinggir lapangan. Pertandingan 2 menit, jam berjalan dari 00:00 sampai 90:00, lalu layar full-time dengan skor akhir.
 
